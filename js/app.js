@@ -18,8 +18,8 @@
       var map = {
         home: EC.pages.home, courses: EC.pages.courses, materials: EC.pages.materials,
         classroom: EC.pages.classroom, quiz: EC.pages.quiz, planner: EC.pages.planner,
-        dashboard: EC.pages2.dashboard, teacher: EC.pages2.teacher, admin: EC.pages2.admin,
-        about: EC.pages2.about, contact: EC.pages2.contact, login: EC.pages2.login
+        dashboard: EC.pages2.dashboard, teacher: EC.pages3.teacher, admin: EC.pages3.admin,
+        about: EC.pages4.about, contact: EC.pages4.contact, login: EC.pages4.login
       };
       setTimeout(function () {
         main.innerHTML = "";
