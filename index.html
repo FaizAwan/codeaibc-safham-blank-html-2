@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDUCORE — Learn Smarter. Achieve More.</title>
+<meta name="description" content="EDUCORE is a premium online learning platform: course marketplace, study materials, video classroom, quizzes, study planner and dashboards for students, teachers and admins.">
+<meta name="keywords" content="EDUCORE, online learning, courses, quizzes, study materials, study planner">
+<meta property="og:title" content="EDUCORE — Learn Smarter. Achieve More.">
+<meta property="og:description" content="Courses, study materials, online classroom, quizzes and a study planner in one premium platform.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="#/home"><span class="logo-mark" aria-hidden="true"></span>EDUCORE</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="mainNav" aria-label="Main">
+    <a href="#/home" data-nav="home">Home</a>
+    <a href="#/courses" data-nav="courses">Courses</a>
+    <a href="#/materials" data-nav="materials">Materials</a>
+    <a href="#/classroom" data-nav="classroom">Classroom</a>
+    <a href="#/quiz" data-nav="quiz">Quizzes</a>
+    <a href="#/planner" data-nav="planner">Planner</a>
+    <a href="#/about" data-nav="about">About</a>
+    <a href="#/contact" data-nav="contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <div id="authArea"></div>
+  </div>
+</header>
+<main id="main"></main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><p class="logo"><span class="logo-mark" aria-hidden="true"></span>EDUCORE</p><p class="muted">Learn Smarter. Achieve More. A front-end demo — your data is saved only in this browser.</p></div>
+    <div><h3>Platform</h3><a href="#/courses">Course marketplace</a><a href="#/materials">Study materials</a><a href="#/classroom">Online classroom</a><a href="#/quiz">Quiz system</a></div>
+    <div><h3>Account</h3><a href="#/dashboard">Student dashboard</a><a href="#/teacher">Teacher dashboard</a><a href="#/admin">Admin dashboard</a><a href="#/login">Sign in</a></div>
+    <div><h3>Contact</h3><a href="mailto:afham467436@gmail.com">afham467436@gmail.com</a><a href="https://wa.me/923488392260" target="_blank" rel="noopener">WhatsApp +92 348 8392260</a></div>
+  </div>
+  <p class="foot-bottom">&copy; <span id="yr"></span> EDUCORE. Sample content is labelled as demo.</p>
+</footer>
+<div id="toastWrap" class="toast-wrap" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/pages2.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
